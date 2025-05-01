@@ -30,9 +30,6 @@ Each cipher includes:
   - Classical cipher algorithms implemented in JavaScript
 - **UX**: Intuitive and minimal UI with drag-and-drop file support
 
-## 📸 Screenshots
-
-> _Add screenshots of your UI for file encryption, and each cipher page here_
 
 ## 📂 Folder Structure
 
