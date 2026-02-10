@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Edge Cloud DGEM Dashboard</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="container">
+    <h1>Edge-Cloud DGEM Simulation</h1>
+    <div class="subtitle">Type1 Urgent → Nearest Edge | Type2 Normal → Cloud→Edge</div>
+
+    <div class="controls">
+        <label for="taskCount">Tasks:</label>
+        <input id="taskCount" type="number" value="50" min="1" max="10000"/>
+        
+        <label class="checkbox-label">
+            <input id="useIFogSim" type="checkbox" checked/>
+            Use iFogSim Metrics
+        </label>
+        
+        <button id="runBtn">Run Simulation</button>
+        <button id="runIFogSimBtn">Run with iFogSim</button>
+        <button id="compareBtn">Compare</button>
+        <button id="loadBtn">Load Results</button>
+    </div>
+
+    <div id="summary" class="summary">Ready to start simulation</div>
+    
+    <!-- Network Topology Visualization -->
+    <div class="network-container">
+        <h3>Animated Visualization</h3>
+        <canvas id="networkCanvas" width="1600" height="800"></canvas>
+        <div class="legend">
+            <div class="legend-item">
+                <span class="legend-color" style="background: #ff6b6b;"></span>
+                <span>Cloud Servers</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #51cf66;"></span>
+                <span>Edge Servers</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #ffd93d;"></span>
+                <span>Type1 Urgent</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #74c0fc;"></span>
+                <span>Type2 Normal</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h4>Edge Server 1</h4>
+            <div id="edge1-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="edge1-count">0 Requests</span>
+        </div>
+        <div class="stat-card">
+            <h4>Edge Server 2</h4>
+            <div id="edge2-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="edge2-count">0 Requests</span>
+        </div>
+        <div class="stat-card">
+            <h4>Edge Server 3</h4>
+            <div id="edge3-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="edge3-count">0 Requests</span>
+        </div>
+        <div class="stat-card">
+            <h4>Edge Server 4</h4>
+            <div id="edge4-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="edge4-count">0 Requests</span>
+        </div>
+        <div class="stat-card">
+            <h4>Edge Server 5</h4>
+            <div id="edge5-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="edge5-count">0 Requests</span>
+        </div>
+        <div class="stat-card">
+            <h4>Edge Server 6</h4>
+            <div id="edge6-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="edge6-count">0 Requests</span>
+        </div>
+        <div class="stat-card">
+            <h4>Edge Server 7</h4>
+            <div id="edge7-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="edge7-count">0 Requests</span>
+        </div>
+        <div class="stat-card">
+            <h4>Cloud Servers</h4>
+            <div id="cloud-load" class="load-bar"><div class="load-fill"></div></div>
+            <span id="cloud-count">0 Requests</span>
+        </div>
+    </div>
+    
+    <div class="chart-container">
+        <canvas id="delayChart" width="900" height="300"></canvas>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="energyChart" width="900" height="300"></canvas>
+    </div>
+    
+    <div id="comparisonSection" class="comparison-section" style="display:none;">
+        <h3>Algorithm Comparison</h3>
+        <div id="comparisonContent"></div>
+    </div>
+    
+    <div class="table-wrapper">
+        <table id="resultsTable">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Type</th>
+                <th>Destination</th>
+                <th>Delay (ms)</th>
+                <th>Energy</th>
+            </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

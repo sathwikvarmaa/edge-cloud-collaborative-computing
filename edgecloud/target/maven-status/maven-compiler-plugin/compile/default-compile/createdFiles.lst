@@ -1,0 +1,14 @@
+com\example\edgecloud\logic\CloudServer.class
+com\example\edgecloud\logic\EdgeServer.class
+com\example\edgecloud\model\Task.class
+com\example\edgecloud\repository\ResultRepository.class
+com\example\edgecloud\service\IFogSimService.class
+com\example\edgecloud\service\SimulatorService.class
+com\example\edgecloud\service\IFogSimIntegrationService.class
+com\example\edgecloud\service\IFogSimService$DeviceMetrics.class
+com\example\edgecloud\model\ResultEntity.class
+com\example\edgecloud\EdgeCloudDashboardApplication.class
+com\example\edgecloud\controller\SimulationController.class
+com\example\edgecloud\logic\IoTDevice.class
+com\example\edgecloud\model\TaskBatchRequest.class
+com\example\edgecloud\logic\DGEMAlgorithm.class

@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "DCNSFog",
+      "request": "launch",
+      "mainClass": "org.fog.test.perfeval.DCNSFog",
+      "projectName": "iFogSim-main_928573d9"
+    },
+    {
+      "type": "java",
+      "name": "Run iFogSim",
+      "request": "launch",
+      "mainClass": "org.fog.test.perfeval.DCNSFog",
+      "projectName": "iFogSim-main",
+      "javaExec": "C:/Users/varma/.jdk/jdk-8/bin/java"
+    }
+  ]
+}

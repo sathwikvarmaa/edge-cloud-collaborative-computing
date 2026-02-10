@@ -1,0 +1,13 @@
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\controller\SimulationController.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\EdgeCloudDashboardApplication.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\logic\CloudServer.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\logic\DGEMAlgorithm.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\logic\EdgeServer.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\logic\IoTDevice.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\model\ResultEntity.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\model\Task.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\model\TaskBatchRequest.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\repository\ResultRepository.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\service\IFogSimIntegrationService.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\service\IFogSimService.java
+C:\Major Project\edgecloud\src\main\java\com\example\edgecloud\service\SimulatorService.java
